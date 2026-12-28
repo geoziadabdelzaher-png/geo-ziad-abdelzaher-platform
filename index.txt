@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:"/geo-ziad-abdelzaher-platform/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+6:I[47257,["$2"],"ClientPageRoot"]
+7:"/geo-ziad-abdelzaher-platform/_next/static/chunks/3ku8vb2usgr5n.js"
+8:"/geo-ziad-abdelzaher-platform/_next/static/chunks/2ggv0d8nxlqqs.js"
+9:I[52683,["$2","$7","$8"],"default"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+15:I[68027,["$2"],"default",1]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/chunks/453n92keztuu3.css","style"]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/1f5d786b20a99255-s.p.0iritm8hg8q1a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/35a31ebad3e15f14-s.p.0c7ha31nuacbu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/3b5f3cdc08f76084-s.p.2vs72h_x6qrve.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/4237cb37ca93cea7-s.p.1fbvi_fot8u4l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/4fb4363ca5982ca4-s.p.40_3w74kn95bo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/861d9be630ba44be-s.p.0da8nscnv1nkd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/8a0c322f60e47dd1-s.p.3ihiqn4pviisd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/941d061a2bd9e7fe-s.p.3ik2qu-u9tgho.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/media/f9a7f4f17784fbaa-s.p.08tn9snzkmifr.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/geo-ziad-abdelzaher-platform/_next/static/chunks/31kcv0shc7qs4.css","style"]
+5:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L6",null,{"Component":"$9","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@a","$@b"]}}],[["$","link","0",{"rel":"stylesheet","href":"/geo-ziad-abdelzaher-platform/_next/static/chunks/31kcv0shc7qs4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/geo-ziad-abdelzaher-platform/_next/static/chunks/3ku8vb2usgr5n.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/geo-ziad-abdelzaher-platform/_next/static/chunks/2ggv0d8nxlqqs.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/geo-ziad-abdelzaher-platform/_next/static/chunks/453n92keztuu3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/geo-ziad-abdelzaher-platform/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","suppressHydrationWarning":true,"className":"S68yaa_variable aMZZ2W_variable _5mpQDW_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col selection:bg-teal-500/20 selection:text-teal-700 dark:selection:text-teal-300","children":["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/geo-ziad-abdelzaher-platform/_next/static/chunks/453n92keztuu3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"BKFuWYP29EmtL6H9ntBgh"}
+a:{}
+b:"$5:0:1:d:r:props:children:0:props:serverProvidedParams:params"
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+16:I[27201,["$2"],"IconMark"]
+e:null
+14:[["$","title","0",{"children":"Geo Ziad Abd Elzaher | منصة الأستاذ الجامعي الذكية"}],["$","meta","1",{"name":"description","content":"منصة دراسية جامعية متكاملة مدعومة بالذكاء الاصطناعي: شرح أكاديمي موثق من ملفات PDF، امتحانات تفاعلية، بطاقات استذكار، خرائط ذهنية، بودكاست، وفيديوهات وايت بورد."}],["$","link","2",{"rel":"icon","href":"/geo-ziad-abdelzaher-platform/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L16","3",{}]]
