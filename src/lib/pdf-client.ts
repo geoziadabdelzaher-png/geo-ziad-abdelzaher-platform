@@ -13,7 +13,7 @@ export async function parsePdfFileToCourse(
   onProgress?: (percent: number, message: string) => void
 ): Promise<Course> {
   const pdfjsLib = await import("pdfjs-dist");
-  pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+  pdfjsLib.GlobalWorkerOptions.workerSrc = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/pdf.worker.min.mjs`;
 
   onProgress?.(10, "جاري قراءة ملف PDF...");
   const arrayBuffer = await file.arrayBuffer();

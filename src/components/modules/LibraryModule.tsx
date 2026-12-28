@@ -78,7 +78,7 @@ export function LibraryModule({
     (async () => {
       try {
         const pdfjsLib = await import("pdfjs-dist");
-        pdfjsLib.GlobalWorkerOptions.workerSrc = "/pdf.worker.min.mjs";
+        pdfjsLib.GlobalWorkerOptions.workerSrc = `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/pdf.worker.min.mjs`;
         const pdf = await pdfjsLib.getDocument({ url: activeCourse.pdfDataUrl! }).promise;
         const page = await pdf.getPage(currentPage);
         if (cancelled || !pdfCanvasRef.current) return;
